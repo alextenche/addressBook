@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM php:8.4-apache AS base
+FROM php:8.6-apache AS base
 
 ENV APACHE_DOCUMENT_ROOT=/var/www/html/public
 RUN docker-php-ext-install pdo_mysql \
